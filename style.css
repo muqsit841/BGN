@@ -1,0 +1,51 @@
+body{background-color:#f8f9fa}
+html,body{height:100%}
+body{min-height:100vh;display:flex;flex-direction:column}
+main h1{font-size:1.5rem;margin-bottom:1rem}
+.stat-card{display:flex;align-items:center;gap:12px}
+.stat-card i{font-size:1.5rem}
+.bg-navy{background-color:#001f3f!important}
+.sidebar-nav{color:#FFD700}
+.sidebar-nav a{color:#FFD700;text-decoration:none}
+.sidebar-nav hr{border-color:rgba(255,215,0,.35);margin:12px 0}
+.sidebar-nav .nav-link{color:#FFD700;padding:.6rem .9rem;border-radius:10px;margin-bottom:8px;display:flex;align-items:center}
+.sidebar-nav .nav-link:hover,.sidebar-nav .nav-link:focus{color:#fff;background:rgba(255,215,0,.22)}
+.sidebar-nav .nav-link.active{background:rgba(255,215,0,.35);color:#fff}
+.sidebar-nav .small{color:rgba(255,215,0,.9)}
+.stat-modern{border:0;border-radius:14px;overflow:hidden;color:#fff;box-shadow:0 8px 20px rgba(0,0,0,.08);transition:transform .2s ease, box-shadow .2s ease}
+.stat-modern:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.12)}
+.stat-modern .card-body{display:flex;align-items:center;justify-content:space-between;padding:18px 20px}
+.stat-modern .label{opacity:.9;font-size:.875rem}
+.stat-modern .value{font-size:1.75rem;font-weight:700;line-height:1.1}
+.stat-modern .icon-wrap{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.15)}
+.stat-modern .icon-wrap i{font-size:1.4rem}
+.stat-navy{background:linear-gradient(135deg,#012a63,#001a3a)}
+.stat-green{background:linear-gradient(135deg,#1e9e63,#107e4c)}
+.stat-red{background:linear-gradient(135deg,#e04b4b,#b92c2c)}
+.stat-amber{background:linear-gradient(135deg,#f0b429,#ce941c)}
+.stat-cyan{background:linear-gradient(135deg,#17a2b8,#0b7285)}
+.app-footer{color:#FFD700;border-top:1px solid rgba(255,215,0,.35)}
+.app-footer a{color:#FFD700}
+.app-footer{margin-top:auto}
+.login-card{border:0;border-radius:16px;overflow:hidden}
+.login-header{background:linear-gradient(135deg,#012a63,#001a3a);padding:28px 20px;color:#FFD700}
+.login-title{font-weight:700}
+.login-subtitle{font-size:.9rem;opacity:.9}
+.login-logo{width:72px;height:72px;object-fit:contain}
+.login-logo-fallback i{font-size:2.2rem;color:#FFD700}
+.btn-gold{background:#FFD700;border-color:#FFD700;color:#001a3a}
+.btn-gold:hover{background:#e6c107;border-color:#e6c107;color:#001a3a}
+.form-control:focus{border-color:#FFD700;box-shadow:0 0 0 .2rem rgba(255,215,0,.25)}
+.brand-logo{width:40px;height:40px;object-fit:contain;image-rendering:auto}
+.brand-title{color:#FFD700}
+.brand-link{color:#FFD700}
+.card-modern{border:1px solid rgba(0,0,0,.06);border-radius:14px;box-shadow:0 8px 20px rgba(0,0,0,.08);transition:transform .2s ease,box-shadow .2s ease;overflow:hidden}
+.card-modern:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.12)}
+.card-modern .card-header{background:linear-gradient(135deg,#012a63,#001a3a);color:#FFD700;border-bottom:0}
+.card-modern--green .card-header{background:linear-gradient(135deg,#1e9e63,#107e4c);color:#fff}
+.card-modern--amber .card-header{background:linear-gradient(135deg,#f0b429,#ce941c);color:#fff}
+.card-modern--cyan .card-header{background:linear-gradient(135deg,#17a2b8,#0b7285);color:#fff}
+.card-modern--navy .card-header{background:linear-gradient(135deg,#012a63,#001a3a);color:#FFD700}
+.navbar-modern{backdrop-filter:saturate(160%) blur(10px)}
+.cta-band{background:linear-gradient(135deg,#012a63,#001a3a);border-radius:16px;color:#fff;box-shadow:0 12px 28px rgba(0,0,0,.12);padding:32px 24px}
+.cta-band .btn{box-shadow:0 6px 16px rgba(0,0,0,.12)}
